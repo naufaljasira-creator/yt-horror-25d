@@ -1,0 +1,20 @@
+﻿{
+  "name": "yt-horror-25d",
+  "version": "1.0.0",
+  "description": "2.5D Dark Paper Cut Horror Motion Graphics",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render HorrorVideo out/video.mp4 --concurrency=1",
+    "build:ci": "remotion render HorrorVideo out/video.mp4 --concurrency=2 --gl=angle --pixel-format=yuv420p"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.220",
+    "@remotion/cli": "^4.0.220"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "typescript": "^5.6.3"
+  }
+}
