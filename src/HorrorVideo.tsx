@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import { AbsoluteFill, Audio, Sequence, staticFile } from 'remotion';
 import { FPS, SCENES } from './scenes/sceneData';
 import { PaperCutScene } from './components/PaperCutScene';

@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from 'remotion';
 import { SceneItem } from '../scenes/sceneData';
 

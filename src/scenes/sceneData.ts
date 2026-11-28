@@ -1,4 +1,4 @@
-﻿export interface SceneItem {
+export interface SceneItem {
   id: number;
   start: number;
   end: number;

@@ -1,4 +1,4 @@
-﻿name: Render Horror Video 2.5D
+name: Render Horror Video 2.5D
 
 on:
   workflow_dispatch:

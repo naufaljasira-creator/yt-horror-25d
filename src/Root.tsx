@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import { Composition } from 'remotion';
 import { HorrorVideo } from './HorrorVideo';
 import { FPS, TOTAL_DURATION_SECONDS } from './scenes/sceneData';
