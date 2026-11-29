@@ -1,37 +1,21 @@
 import React from 'react';
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from 'remotion';
 import { SceneItem } from '../scenes/sceneData';
+import { GhostFullBody, HikerFullBody, OverTheShoulderFemale } from './Characters';
+import {
+  Campfire,
+  DensePineForest,
+  DetailedMoon,
+  DetailedTent,
+  GrassLayer,
+  TentInterior,
+  TentInteriorTopDown,
+} from './EnvironmentAssets';
 
 interface Props {
   scene: SceneItem;
   durationInFrames: number;
 }
-
-const PALETTE = {
-  skyTop: '#020612',
-  skyMid: '#07132b',
-  skyLow: '#0f244a',
-  layerFar: '#0b1b38',
-  layerMid: '#071226',
-  layerNear: '#040a17',
-  layerFore: '#02050c',
-  moon: '#dbeafe',
-  accentBlue: '#38bdf8',
-  accentOrange: '#fb923c',
-  accentRed: '#ef4444',
-};
-
-const PineTree: React.FC<{ x: number; y: number; scale?: number; color: string }> = ({
-  x,
-  y,
-  scale = 1,
-  color,
-}) => (
-  <g transform={`translate(${x}, ${y}) scale(${scale})`}>
-    <polygon points="0,-240 -55,-110 -25,-110 -75,10 -35,10 -95,150 95,150 35,10 75,10 25,-110 55,-110" fill={color} />
-    <rect x="-14" y="140" width="28" height="90" fill={color} />
-  </g>
-);
 
 export const PaperCutScene: React.FC<Props> = ({ scene, durationInFrames }) => {
   const frame = useCurrentFrame();
@@ -41,240 +25,343 @@ export const PaperCutScene: React.FC<Props> = ({ scene, durationInFrames }) => {
     extrapolateRight: 'clamp',
   });
 
-  // Deep 2.5D parallax movements
-  const bgScale = interpolate(progress, [0, 1], [1.0, 1.07]);
-  const midX = interpolate(progress, [0, 1], [-18, 18]);
-  const nearX = interpolate(progress, [0, 1], [28, -28]);
-  const foreScale = interpolate(progress, [0, 1], [1.02, 1.12]);
-  const mistX = interpolate(progress, [0, 1], [-80, 80]);
+  // Dynamic Camera Rig (12 Variasi Sudut Pengambilan Gambar)
+  let camScale = 1;
+  let camX = 0;
+  let camY = 0;
+  let camRot = 0;
 
-  // Shake effect for panic/terror scenes
-  const isShaking = ['tent_knocking', 'neck_twist', 'rescue_zipper_open'].includes(scene.visual);
-  const shakeX = isShaking ? Math.sin(frame * 1.9) * 8 : 0;
-  const shakeY = isShaking ? Math.cos(frame * 2.3) * 5 : 0;
+  switch (scene.camera) {
+    case 'high_angle_wide':
+      camScale = interpolate(progress, [0, 1], [1.0, 1.15]);
+      camY = interpolate(progress, [0, 1], [-40, 20]);
+      break;
+    case 'third_person_pan':
+      camScale = 1.08;
+      camX = interpolate(progress, [0, 1], [-55, 55]);
+      break;
+    case 'third_person_aku_back':
+      camScale = interpolate(progress, [0, 1], [1.02, 1.14]);
+      camX = interpolate(progress, [0, 1], [15, -20]);
+      break;
+    case 'ext_three_quarter':
+      camScale = interpolate(progress, [0, 1], [1.04, 1.18]);
+      camX = interpolate(progress, [0, 1], [-30, 25]);
+      break;
+    case 'int_looking_out':
+      camScale = interpolate(progress, [0, 1], [1.02, 1.12]);
+      break;
+    case 'top_down_tent':
+      camScale = interpolate(progress, [0, 1], [1.0, 1.14]);
+      camRot = interpolate(progress, [0, 1], [-1.2, 1.2]);
+      break;
+    case 'ots_left':
+      camScale = interpolate(progress, [0, 1], [1.04, 1.14]);
+      camX = interpolate(progress, [0, 1], [12, -18]);
+      break;
+    case 'ots_right':
+      camScale = interpolate(progress, [0, 1], [1.04, 1.14]);
+      camX = interpolate(progress, [0, 1], [-12, 18]);
+      break;
+    case 'pov_push':
+      camScale = interpolate(progress, [0, 1], [1.0, 1.24]);
+      camY = Math.sin(frame * 0.25) * 6;
+      break;
+    case 'low_angle_up':
+      camScale = interpolate(progress, [0, 1], [1.08, 1.22]);
+      camY = interpolate(progress, [0, 1], [65, -45]);
+      break;
+    case 'dutch_panic':
+      camScale = interpolate(progress, [0, 1], [1.08, 1.2]);
+      camRot = interpolate(progress, [0, 1], [-3.2, 3.2]) + Math.sin(frame * 1.9) * 1.4;
+      camX = Math.sin(frame * 2.2) * 10;
+      camY = Math.cos(frame * 2.5) * 7;
+      break;
+    case 'closeup_slow':
+      camScale = interpolate(progress, [0, 1], [1.14, 1.36]);
+      camY = interpolate(progress, [0, 1], [20, -40]);
+      break;
+  }
 
-  // Fade in/out smooth transition
+  const pFar = interpolate(progress, [0, 1], [-12, 12]);
+  const pMid = interpolate(progress, [0, 1], [-30, 30]);
+  const pSubject = interpolate(progress, [0, 1], [12, -12]);
+  const pFore = interpolate(progress, [0, 1], [50, -50]);
+  const mistX = interpolate(progress, [0, 1], [-90, 90]);
+
   const opacity = interpolate(
     frame,
-    [0, 10, Math.max(11, durationInFrames - 10), Math.max(12, durationInFrames)],
+    [0, 8, Math.max(9, durationInFrames - 8), Math.max(10, durationInFrames)],
     [0, 1, 1, 0],
     { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }
   );
 
   const isMorning = scene.visual === 'morning_sar_bushes';
-  const isOrangeLight = scene.visual === 'empty_tent_orange' || scene.visual === 'rescue_zipper_open';
+  const isOrange = scene.visual === 'empty_tent_orange' || scene.visual === 'rescue_zipper_open';
 
-  const renderSubject = () => {
+  // Scene yang benar-benar berada DI DALAM TENDA (Interior)
+  const isInteriorScene = [
+    'hood_up_rain',
+    'tent_knocking',
+    'frozen_beside_me',
+    'dry_jacket_touch',
+    'whisper_fabric',
+    'headlamp_beam',
+    'torn_jacket_grave',
+    'dead_silence',
+    'dual_voice_reveal',
+    'neck_twist',
+    'rescue_zipper_open',
+  ].includes(scene.visual);
+
+  const renderSceneContent = () => {
     switch (scene.visual) {
       case 'mountain_hook':
         return (
           <g>
-            <circle cx="540" cy="420" r="130" fill={PALETTE.moon} opacity="0.88" />
-            <path d="M0,1250 L280,760 L560,1040 L840,680 L1080,1180 L1080,1920 L0,1920 Z" fill={PALETTE.layerFar} />
-            <path d="M0,1450 L360,1150 L720,1260 L1080,1050 L1080,1920 L0,1920 Z" fill={PALETTE.layerMid} />
-            <polygon points="540,1280 410,1480 670,1480" fill="#173566" />
-            <polygon points="540,1280 515,1480 565,1480" fill="#60a5fa" opacity="0.6" />
+            <DetailedTent x={540} y={1470} scale={0.95} zipperOpen={0.22} innerGlow="#ef4444" />
+            <Campfire x={200} y={1500} frame={frame} scale={0.85} />
+            <GhostFullBody x={830} y={1280} scale={1.05} pose="looming" redEyes={true} wideGrin={true} />
           </g>
         );
+
       case 'camp_pos4':
         return (
           <g>
-            <path d="M0,1180 L300,880 L650,980 L1080,820 L1080,1920 L0,1920 Z" fill={PALETTE.layerFar} />
-            <polygon points="540,1040 270,1460 810,1460" fill="#132c57" />
-            <polygon points="540,1040 480,1460 600,1460" fill="#071226" />
-            <circle cx="310" cy="1340" r="24" fill={PALETTE.layerFore} />
-            <rect x="292" y="1364" width="36" height="100" rx="14" fill={PALETTE.layerFore} />
-            <circle cx="770" cy="1330" r="24" fill={PALETTE.layerFore} />
-            <rect x="752" y="1354" width="36" height="110" rx="14" fill={PALETTE.layerFore} />
+            <DetailedTent x={560} y={1450} scale={1.1} zipperOpen={0.2} />
+            <Campfire x={190} y={1490} frame={frame} scale={0.95} />
+            {/* Full-body proporsional Aku (Wanita Ponytail) & Dimas */}
+            <HikerFullBody x={350} y={1280} scale={1.0} jacketColor="#1d4ed8" isFemale={true} expression="normal" hasHeadlamp={true} />
+            <HikerFullBody x={800} y={1270} scale={1.05} jacketColor="#334155" expression="normal" flip={true} />
           </g>
         );
+
+      // REVISI: Third-Person dari sisi "Aku" melihat Dimas full-body pergi ke semak pinus
       case 'dimas_leaves':
         return (
           <g>
-            <rect x="120" y="340" width="840" height="1100" rx="20" fill={PALETTE.layerFar} />
-            <polygon points="540,420 220,1440 860,1440" fill="#0d2247" />
-            <circle cx="540" cy="1080" r="28" fill={PALETTE.layerFore} />
-            <rect x="515" y="1110" width="50" height="140" rx="18" fill={PALETTE.layerFore} />
-            <text x="540" y="540" textAnchor="middle" fill="#93c5fd" fontSize="64" fontWeight="bold" opacity="0.65">01:00</text>
+            {/* Dimas Full-Body berjalan menjauh ke arah semak pinus */}
+            <HikerFullBody
+              x={680 + progress * 110}
+              y={1280 - progress * 45}
+              scale={0.88 - progress * 0.25}
+              jacketColor="#334155"
+              hoodUp={true}
+              pose="walking"
+              frame={frame}
+            />
+            {/* Tenda di kiri tempat Aku berdiri/mengawasi */}
+            <DetailedTent x={220} y={1520} scale={1.15} zipperOpen={0.75} innerGlow="#0a1a38" />
+            {/* Aku (Wanita Ponytail) tampak belakang (Third-Person) mengawasi Dimas */}
+            <HikerFullBody
+              x={310}
+              y={1350}
+              scale={1.35}
+              jacketColor="#1d4ed8"
+              isFemale={true}
+              pose="back_view"
+            />
+            <text x="760" y="500" textAnchor="middle" fill="#ef4444" fontSize="60" fontWeight="bold" fontFamily="monospace">
+              01:00 WIB
+            </text>
           </g>
         );
+
+      // REVISI: Sudut Sisi Luar Tenda memperlihatkan proses Dimas Palsu membungkuk masuk tenda
       case 'zipper_open_return':
         return (
           <g>
-            <polygon points="540,260 120,1520 960,1520" fill="#0d2042" />
-            <line x1="540" y1="320" x2="540" y2={320 + progress * 900} stroke="#60a5fa" strokeWidth="8" strokeDasharray="16 12" />
-            <ellipse cx="540" cy="1260" rx="220" ry="120" fill={PALETTE.layerFore} />
-            <circle cx="380" cy="1210" r="55" fill={PALETTE.layerFore} />
+            <Campfire x={170} y={1510} frame={frame} scale={0.65} />
+            {/* Tenda Solid dari sudut 3/4 luar, resleting terbuka perlahan */}
+            <DetailedTent x={640} y={1470} scale={1.2} zipperOpen={Math.min(0.85, progress * 1.4)} innerGlow="#050c1c" />
+            {/* Proses Dimas Palsu (Full-Body) mendekat lalu membungkuk masuk ke pintu tenda */}
+            <GhostFullBody
+              x={340 + progress * 290}
+              y={1290 + (progress > 0.45 ? 25 : 0)}
+              scale={1.08 - progress * 0.16}
+              pose={progress > 0.45 ? 'crouching' : 'standing'}
+              redEyes={false}
+              wideGrin={false}
+              tornJacket={false}
+            />
           </g>
         );
+
+      // REVISI: Di Dalam Tenda (Top-Down) — Aku & Sosok di sebelah membelakangi dengan kupluk
       case 'hood_up_rain':
         return (
           <g>
-            <polygon points="540,220 80,1550 1000,1550" fill="#0b1d3d" />
-            <path d="M360,1280 Q540,940 720,1280 L760,1520 L320,1520 Z" fill={PALETTE.layerFore} />
-            <circle cx="540" cy="960" r="105" fill={PALETTE.layerFore} />
-            {[...Array(14)].map((_, i) => (
-              <line
-                key={i}
-                x1={100 + i * 70}
-                y1={(frame * 18 + i * 130) % 1400}
-                x2={80 + i * 70}
-                y2={((frame * 18 + i * 130) % 1400) + 70}
-                stroke="#93c5fd"
-                strokeWidth="3"
-                opacity="0.35"
-              />
-            ))}
+            <TentInteriorTopDown />
+            <HikerFullBody x={320} y={960} scale={1.35} jacketColor="#1d4ed8" isFemale={true} pose="lying" expression="normal" />
+            <HikerFullBody x={760} y={960} scale={1.35} jacketColor="#1e293b" hoodUp={true} pose="lying" expression="sleeping" flip={true} />
           </g>
         );
+
       case 'running_footsteps':
         return (
           <g>
-            <PineTree x={180 - progress * 90} y={1150} scale={1.8} color={PALETTE.layerFar} />
-            <PineTree x={880 + progress * 90} y={1150} scale={1.9} color={PALETTE.layerFar} />
-            <PineTree x={540} y={1220} scale={1.3 + progress * 0.4} color={PALETTE.layerMid} />
-            <circle cx={380 + progress * 160} cy="1160" r={45 + progress * 25} fill={PALETTE.layerFore} />
-            <path d={`M${340 + progress * 160},1210 L${420 + progress * 160},1210 L${460 + progress * 160},1460 L${300 + progress * 160},1460 Z`} fill={PALETTE.layerFore} />
+            <DetailedTent x={860} y={1470} scale={0.78} />
+            {/* Dimas Full-Body berlari kencang dari hutan */}
+            <HikerFullBody
+              x={160 + progress * 460}
+              y={1310}
+              scale={0.85 + progress * 0.25}
+              jacketColor="#334155"
+              pose="running"
+              expression="scared"
+              frame={frame}
+            />
           </g>
         );
+
+      // REVISI: Di Dalam Tenda — Bayangan menggedor kain pintu tenda dari luar
       case 'tent_knocking':
         return (
           <g>
-            <polygon points="540,220 90,1540 990,1540" fill="#122b57" />
-            <circle cx="540" cy="920" r={110 + Math.sin(frame * 1.4) * 18} fill="#040b18" opacity="0.85" />
-            <ellipse cx="420" cy="980" rx="55" ry="90" fill="#020612" opacity="0.9" />
-            <ellipse cx="660" cy="980" rx="55" ry="90" fill="#020612" opacity="0.9" />
+            <TentInterior doorOpen={false} shadowOutside="knocking" frame={frame} />
+            <HikerFullBody x={310} y={1390} scale={1.25} jacketColor="#1d4ed8" isFemale={true} expression="shocked" />
           </g>
         );
+
+      // REVISI: Di Dalam Tenda (Top-Down) — Aku kaku kaget melihat sosok pucat di sebelah
       case 'frozen_beside_me':
         return (
           <g>
-            <rect x="0" y="0" width={width} height={height} fill="#061229" />
-            <path d="M180,1480 Q540,1080 900,1480 L950,1920 L130,1920 Z" fill={PALETTE.layerFore} />
-            <circle cx="360" cy="1160" r="115" fill={PALETTE.layerFore} />
-            <circle cx="395" cy="1145" r="10" fill="#93c5fd" opacity="0.4" />
+            <TentInteriorTopDown />
+            <HikerFullBody x={320} y={960} scale={1.4} jacketColor="#1d4ed8" isFemale={true} pose="lying" expression="shocked" />
+            <GhostFullBody x={760} y={960} scale={1.4} pose="lying" headRotate={-10} redEyes={false} wideGrin={false} />
           </g>
         );
+
+      // POV di dalam tenda: Tangan menjulur menepuk bahu sosok yang berbaring
       case 'dry_jacket_touch':
         return (
           <g>
-            <path d="M480,1550 Q720,960 1080,1080 L1080,1920 L480,1920 Z" fill={PALETTE.layerFore} />
-            <path d={`M${-50 + progress * 260},1180 L${340 + progress * 260},1100 L${360 + progress * 260},1170 L${-50 + progress * 260},1270 Z`} fill="#1e3a6e" />
-            <circle cx={365 + progress * 260} cy="1130" r="36" fill="#2b4f8f" />
+            <TentInterior doorOpen={false} />
+            <GhostFullBody x={690} y={1200} scale={1.45} pose="lying" headRotate={-8} redEyes={false} wideGrin={false} />
+            <path
+              d={`M${-40 + progress * 240},1480 L${320 + progress * 240},1220 L${365 + progress * 240},1265 L${-10 + progress * 240},1580 Z`}
+              fill="#1d4ed8"
+              stroke="#020612"
+              strokeWidth="5"
+            />
+            <circle cx={350 + progress * 240} cy="1240" r="32" fill="#c4d2e0" stroke="#020612" strokeWidth="3" />
           </g>
         );
+
+      // Di Dalam Tenda (OTS dari bahu Aku melihat bayangan berbisik di balik kain tenda)
       case 'whisper_fabric':
         return (
           <g>
-            <polygon points="540,180 60,1580 1020,1580" fill="#0e244a" />
-            <ellipse cx="540" cy="880" rx="165" ry="220" fill="#030816" opacity="0.92" />
-            <circle cx="485" cy="850" r="14" fill="#e0f2fe" opacity="0.7" />
-            <circle cx="595" cy="850" r="14" fill="#e0f2fe" opacity="0.7" />
+            <TentInterior doorOpen={false} shadowOutside="whisper" frame={frame} />
           </g>
         );
+
       case 'dilemma_split':
         return (
           <g>
             <rect x="0" y="0" width="535" height={height} fill="#0c2145" />
             <rect x="545" y="0" width="535" height={height} fill="#040b1a" />
-            <line x1="540" y1="0" x2="540" y2={height} stroke="#60a5fa" strokeWidth="6" opacity="0.6" />
-            <circle cx="270" cy="880" r="95" fill={PALETTE.layerFore} />
-            <rect x="175" y="990" width="190" height="320" rx="40" fill={PALETTE.layerFore} />
-            <circle cx="810" cy="880" r="95" fill="#132d59" />
-            <rect x="715" y="990" width="190" height="320" rx="40" fill="#132d59" />
+            <line x1="540" y1="0" x2="540" y2={height} stroke="#ef4444" strokeWidth="6" />
+            <HikerFullBody x={270} y={1180} scale={1.25} jacketColor="#334155" expression="scared" />
+            <GhostFullBody x={810} y={1180} scale={1.25} redEyes={true} wideGrin={true} />
           </g>
         );
+
+      // POV di Dalam Tenda: Sorotan Headlamp ke sosok di sebelah
       case 'headlamp_beam':
         return (
           <g>
-            <polygon points="180,980 1080,580 1080,1480" fill="#93c5fd" opacity={0.18 + progress * 0.25} />
-            <circle cx="180" cy="980" r="36" fill="#e0f2fe" />
-            <path d="M620,1460 Q820,860 1080,1040 L1080,1920 L620,1920 Z" fill={PALETTE.layerFore} />
+            <TentInterior doorOpen={false} />
+            <polygon points="180,1080 1080,620 1080,1520" fill="#fef08a" opacity={0.18 + progress * 0.24} />
+            <HikerFullBody x={250} y={1280} scale={1.2} jacketColor="#1d4ed8" isFemale={true} expression="scared" hasHeadlamp={true} />
+            <GhostFullBody x={760} y={1250} scale={1.25} headRotate={-12} redEyes={true} wideGrin={false} />
           </g>
         );
+
+      // Close-up di Dalam Tenda: Robekan jaket & bau tanah kuburan
       case 'torn_jacket_grave':
         return (
           <g>
-            <rect x="180" y="420" width="720" height="1120" rx="140" fill="#0d2142" />
-            <polygon points="540,560 495,880 570,1040 515,1340 565,1040 520,860" fill="#02050c" stroke="#38bdf8" strokeWidth="4" />
-            <ellipse cx="540" cy={960 - progress * 140} rx="180" ry="70" fill="#64748b" opacity="0.32" />
+            <TentInterior doorOpen={false} />
+            <GhostFullBody x={540} y={1220} scale={1.85} headRotate={-14} redEyes={true} wideGrin={true} tornJacket={true} />
+            <ellipse cx="540" cy={1260 - progress * 120} rx="230" ry="60" fill="#64748b" opacity="0.38" />
           </g>
         );
+
+      // Di Dalam Tenda: Sunyi senyap menatap resleting pintu
       case 'dead_silence':
         return (
           <g>
-            <polygon points="540,260 120,1520 960,1520" fill="#07152e" />
-            <line x1="540" y1="260" x2="540" y2="1520" stroke="#3b82f6" strokeWidth="6" opacity="0.45" />
-            <circle cx="540" cy="960" r="32" fill="#93c5fd" opacity="0.5" />
+            <TentInterior doorOpen={false} />
+            <HikerFullBody x={540} y={1360} scale={1.2} jacketColor="#1d4ed8" isFemale={true} pose="back_view" />
           </g>
         );
+
+      // Low-Angle Luar Tenda: Bayangan tinggi raksasa menjulang melebihi puncak tenda
       case 'tall_shadow_outside':
         return (
           <g>
-            <polygon points="540,940 240,1520 840,1520" fill="#132e5c" />
-            <rect x="465" y="340" width="150" height="1180" rx="60" fill="#010308" />
-            <circle cx="540" cy="300" r="85" fill="#010308" />
-            <circle cx="512" cy="295" r="8" fill="#e0f2fe" />
-            <circle cx="568" cy="295" r="8" fill="#e0f2fe" />
+            <DetailedTent x={540} y={1500} scale={0.95} zipperOpen={0} />
+            <GhostFullBody x={540} y={960} scale={1.55} pose="looming" redEyes={true} wideGrin={true} />
           </g>
         );
+
+      // Di Dalam Tenda: Sosok bersuara ganda
       case 'dual_voice_reveal':
         return (
           <g>
-            <circle cx={530 - Math.sin(frame * 0.4) * 6} cy="860" r="145" fill="#0d254f" opacity="0.7" />
-            <circle cx={550 + Math.sin(frame * 0.4) * 6} cy="860" r="145" fill="#020612" />
-            <path d="M260,1520 Q540,1000 820,1520 Z" fill="#020612" />
-          </g>
-        );
-      case 'neck_twist':
-        return (
-          <g>
-            <path d="M240,1580 Q540,1040 840,1580 Z" fill="#020612" />
-            <g transform={`translate(540, 860) rotate(${progress * 155})`}>
-              <ellipse cx="0" cy="0" rx="130" ry="155" fill="#030816" stroke="#1e3a6e" strokeWidth="5" />
-              <circle cx="-42" cy="-15" r="14" fill="#f8fafc" />
-              <circle cx="42" cy="-15" r="14" fill="#f8fafc" />
-              <path d="M-50,55 Q0,95 50,55" stroke="#f8fafc" strokeWidth="7" fill="none" />
+            <TentInterior doorOpen={false} shadowOutside="tall_giant" />
+            <GhostFullBody x={525 - Math.sin(frame * 0.5) * 8} y={1250} scale={1.65} redEyes={true} wideGrin={true} />
+            <g opacity="0.38">
+              <GhostFullBody x={555 + Math.sin(frame * 0.5) * 8} y={1250} scale={1.65} redEyes={true} wideGrin={true} />
             </g>
           </g>
         );
+
+      // Close-Up di Dalam Tenda: Leher berputar dengan bunyi tulang patah
+      case 'neck_twist':
+        return (
+          <g>
+            <TentInterior doorOpen={false} />
+            <GhostFullBody x={540} y={1260} scale={2.15} headRotate={progress * 155} redEyes={true} wideGrin={true} />
+          </g>
+        );
+
+      // Dari Dalam Tenda melihat ke Luar: Resleting ditarik paksa dua pendaki bersenter oranye
       case 'rescue_zipper_open':
         return (
           <g>
-            <polygon points="540,260 60,1560 1020,1560" fill="#1a3461" />
-            <polygon points="540,340 280,1520 800,1520" fill={PALETTE.accentOrange} opacity="0.45" />
-            <circle cx="410" cy="980" r="65" fill="#020612" />
-            <rect x="355" y="1060" width="110" height="320" rx="30" fill="#020612" />
-            <circle cx="670" cy="960" r="65" fill="#020612" />
-            <rect x="615" y="1040" width="110" height="340" rx="30" fill="#020612" />
+            <TentInterior doorOpen={true} doorGlow="#9a3412" />
+            <HikerFullBody x={410} y={1240} scale={1.1} jacketColor="#ea580c" expression="shocked" hasHeadlamp={true} />
+            <HikerFullBody x={670} y={1240} scale={1.1} jacketColor="#d97706" expression="shocked" hasHeadlamp={true} flip={true} />
           </g>
         );
+
+      // Dari Luar Tenda (OTS kanan): Melihat ke dalam tenda yang kosong disinari senter oranye
       case 'empty_tent_orange':
         return (
           <g>
-            <polygon points="540,300 120,1520 960,1520" fill="#2a1f1b" />
-            <polygon points="540,340 220,1480 860,1480" fill={PALETTE.accentOrange} opacity="0.28" />
-            <ellipse cx="540" cy="1360" rx="260" ry="65" fill="#071226" opacity="0.85" />
+            <DetailedTent x={460} y={1490} scale={1.3} zipperOpen={0.92} innerGlow="#7c2d12" />
           </g>
         );
+
+      // High-Angle Pagi Hari: Tim SAR menemukan Dimas pingsan di semak
       case 'morning_sar_bushes':
         return (
           <g>
-            <circle cx="540" cy="480" r="140" fill="#cbd5e1" opacity="0.55" />
-            <path d="M0,1260 L340,940 L720,1080 L1080,880 L1080,1920 L0,1920 Z" fill="#1e3a5f" />
-            <ellipse cx="540" cy="1390" rx="180" ry="60" fill="#091529" />
-            <circle cx="290" cy="1260" r="32" fill="#ea580c" />
-            <rect x="268" y="1296" width="44" height="110" rx="12" fill="#ea580c" />
+            <HikerFullBody x={330} y={1280} scale={1.05} jacketColor="#ea580c" expression="normal" />
+            <HikerFullBody x={740} y={1380} scale={1.0} jacketColor="#334155" pose="lying" expression="sleeping" flip={true} />
           </g>
         );
+
+      // Low-Angle Ending Twist
       case 'final_twist_ending':
       default:
         return (
           <g>
-            <circle cx="540" cy="440" r="110" fill={PALETTE.moon} opacity="0.75" />
-            <path d="M0,1300 L260,820 L580,1060 L880,740 L1080,1200 L1080,1920 L0,1920 Z" fill={PALETTE.layerFar} />
-            <polygon points="540,1260 430,1460 650,1460" fill="#17386e" />
-            <polygon points="540,1260 520,1460 560,1460" fill="#02050c" />
+            <DetailedTent x={540} y={1480} scale={0.95} zipperOpen={0.35} innerGlow="#020612" />
+            <GhostFullBody x={540} y={1180} scale={1.3} pose="looming" redEyes={true} wideGrin={true} />
           </g>
         );
     }
@@ -286,9 +373,9 @@ export const PaperCutScene: React.FC<Props> = ({ scene, durationInFrames }) => {
         opacity,
         background: isMorning
           ? 'linear-gradient(180deg, #1e293b 0%, #334155 55%, #0f172a 100%)'
-          : isOrangeLight
+          : isOrange
           ? 'linear-gradient(180deg, #07132b 0%, #1c1917 60%, #020612 100%)'
-          : `linear-gradient(180deg, ${PALETTE.skyTop} 0%, ${PALETTE.skyMid} 55%, ${PALETTE.skyLow} 100%)`,
+          : 'linear-gradient(180deg, #020612 0%, #07132b 55%, #0f244a 100%)',
         overflow: 'hidden',
       }}
     >
@@ -297,38 +384,51 @@ export const PaperCutScene: React.FC<Props> = ({ scene, durationInFrames }) => {
         height={height}
         viewBox={`0 0 ${width} ${height}`}
         style={{
-          transform: `translate(${shakeX}px, ${shakeY}px) scale(${bgScale})`,
+          transform: `translate(${camX}px, ${camY}px) scale(${camScale}) rotate(${camRot}deg)`,
+          transformOrigin: '50% 50%',
         }}
       >
-        {/* Layer 1: Deep Background Stars / Fog */}
-        <g opacity="0.45">
-          <circle cx="180" cy="240" r="3" fill="#e2ecff" />
-          <circle cx="820" cy="310" r="4" fill="#e2ecff" />
-          <circle cx="340" cy="490" r="2.5" fill="#e2ecff" />
-          <circle cx="910" cy="190" r="3" fill="#e2ecff" />
+        {/* Background Outdoor hanya muncul untuk scene luar ruangan */}
+        {!isInteriorScene && (
+          <>
+            {!isMorning && <DetailedMoon x={820 + pFar * 0.4} y={320} r={98} />}
+            <g transform={`translate(${pFar}, 0)`}>
+              <path d="M-80,1260 L260,780 L580,1040 L880,720 L1160,1220 L1160,1920 L-80,1920 Z" fill="#0b1b38" />
+              <DensePineForest color="#08142b" yBase={1280} seedOffset={-20} />
+            </g>
+            <g transform={`translate(${pMid}, 0)`}>
+              <DensePineForest color="#050e1f" yBase={1400} seedOffset={35} />
+            </g>
+          </>
+        )}
+
+        {/* Subjek Utama / Interior Tenda */}
+        <g transform={isInteriorScene ? undefined : `translate(${pSubject}, 0)`}>
+          {renderSceneContent()}
         </g>
 
-        {/* Layer 2: Midground Subject (Parallax Mid) */}
-        <g transform={`translate(${midX}, 0)`}>{renderSubject()}</g>
+        {/* Kabut & Rerumputan hanya di Outdoor */}
+        {!isInteriorScene && (
+          <>
+            <g transform={`translate(${mistX}, 0)`} opacity="0.22">
+              <ellipse cx="260" cy="1460" rx="440" ry="120" fill="#93c5fd" />
+              <ellipse cx="820" cy="1560" rx="460" ry="130" fill="#60a5fa" />
+            </g>
+            <g transform={`translate(${pFore}, 0)`}>
+              <GrassLayer color="#02050c" yBase={1680} />
+            </g>
+          </>
+        )}
 
-        {/* Layer 3: Rolling Paper-Cut Mist */}
-        <g transform={`translate(${mistX}, 0)`} opacity="0.22">
-          <ellipse cx="260" cy="1420" rx="420" ry="120" fill="#93c5fd" />
-          <ellipse cx="820" cy="1520" rx="460" ry="130" fill="#60a5fa" />
-        </g>
-
-        {/* Layer 4: Foreground Paper-Cut Framing (Deep Parallax) */}
-        <g transform={`translate(${nearX}, 0) scale(${foreScale})`} style={{ transformOrigin: '540px 1920px' }}>
-          <PineTree x={60} y={1460} scale={1.7} color={PALETTE.layerFore} />
-          <PineTree x={1020} y={1480} scale={1.8} color={PALETTE.layerFore} />
-          <path d="M-100,1620 Q540,1490 1180,1640 L1180,2020 L-100,2020 Z" fill={PALETTE.layerFore} />
-        </g>
+        {/* Foreground OTS Wanita Ponytail jika mode OTS aktif */}
+        {scene.camera === 'ots_left' && <OverTheShoulderFemale side="left" />}
+        {scene.camera === 'ots_right' && <OverTheShoulderFemale side="right" />}
       </svg>
 
-      {/* Dark Vignette */}
+      {/* Vignette */}
       <AbsoluteFill
         style={{
-          background: 'radial-gradient(circle at 50% 45%, transparent 45%, rgba(2, 6, 18, 0.85) 100%)',
+          background: 'radial-gradient(circle at 50% 45%, transparent 40%, rgba(2, 6, 18, 0.88) 100%)',
           pointerEvents: 'none',
         }}
       />
