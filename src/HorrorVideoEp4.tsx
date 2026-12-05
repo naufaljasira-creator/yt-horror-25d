@@ -4,7 +4,7 @@ import { loadFont as loadPlayfair } from '@remotion/google-fonts/PlayfairDisplay
 import { loadFont as loadJakarta } from '@remotion/google-fonts/PlusJakartaSans';
 import { loadFont as loadMono } from '@remotion/google-fonts/JetBrainsMono';
 import { FPS, SCENES_EP4, SUBTITLES_EP4 } from './scenes/sceneDataEp4';
-import { PaperCutSceneEp4 } from './components/PaperCutSceneEp4';
+import { PuppetDioramaSceneEp4 as PaperCutSceneEp4 } from './components/PuppetDioramaSceneEp4';
 
 const { fontFamily: serifFont } = loadPlayfair();
 const { fontFamily: sansFont } = loadJakarta();
