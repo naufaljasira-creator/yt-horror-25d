@@ -1,17 +1,21 @@
 import React from 'react';
 import { Composition } from 'remotion';
-import { HorrorVideoEp4 } from './HorrorVideoEp4';
-import { FPS, TOTAL_DURATION_EP4 } from './scenes/sceneDataEp4';
+import { Episode5 } from './scenes/Episode5';
+import { EP5_DURATION_SEC } from './scenes/sceneDataEp5';
 
 export const RemotionRoot: React.FC = () => {
   return (
-    <Composition
-      id="HorrorVideo"
-      component={HorrorVideoEp4}
-      durationInFrames={Math.ceil(TOTAL_DURATION_EP4 * FPS)}
-      fps={FPS}
-      width={1080}
-      height={1920}
-    />
+    <>
+      <Composition
+        id="Episode5"
+        component={Episode5}
+        durationInFrames={Math.round(EP5_DURATION_SEC * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+    </>
   );
 };
+
+export const Root = RemotionRoot;

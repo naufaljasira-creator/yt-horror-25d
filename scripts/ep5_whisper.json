@@ -1,0 +1,1902 @@
+{
+  "duration": 147.48,
+  "audio_file": "audio/vo_ep5.wav",
+  "segments": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 9.66,
+      "text": "Ini adalah kisah nyata pendakian kami di salah satu gunung di Jawa yang sampai hari ini membuat saya tidak pernah lagi berani naik gunung saat cuaca mendung.",
+      "words": [
+        {
+          "word": "Ini",
+          "start": 0.0,
+          "end": 0.18
+        },
+        {
+          "word": "adalah",
+          "start": 0.18,
+          "end": 0.7
+        },
+        {
+          "word": "kisah",
+          "start": 0.7,
+          "end": 1.12
+        },
+        {
+          "word": "nyata",
+          "start": 1.12,
+          "end": 1.46
+        },
+        {
+          "word": "pendakian",
+          "start": 1.46,
+          "end": 2.0
+        },
+        {
+          "word": "kami",
+          "start": 2.0,
+          "end": 2.38
+        },
+        {
+          "word": "di",
+          "start": 2.38,
+          "end": 2.86
+        },
+        {
+          "word": "salah",
+          "start": 2.86,
+          "end": 3.06
+        },
+        {
+          "word": "satu",
+          "start": 3.06,
+          "end": 3.42
+        },
+        {
+          "word": "gunung",
+          "start": 3.42,
+          "end": 3.76
+        },
+        {
+          "word": "di",
+          "start": 3.76,
+          "end": 3.94
+        },
+        {
+          "word": "Jawa",
+          "start": 3.94,
+          "end": 4.26
+        },
+        {
+          "word": "yang",
+          "start": 4.26,
+          "end": 5.36
+        },
+        {
+          "word": "sampai",
+          "start": 5.36,
+          "end": 5.72
+        },
+        {
+          "word": "hari",
+          "start": 5.72,
+          "end": 5.96
+        },
+        {
+          "word": "ini",
+          "start": 5.96,
+          "end": 6.18
+        },
+        {
+          "word": "membuat",
+          "start": 6.18,
+          "end": 6.52
+        },
+        {
+          "word": "saya",
+          "start": 6.52,
+          "end": 6.7
+        },
+        {
+          "word": "tidak",
+          "start": 6.7,
+          "end": 6.96
+        },
+        {
+          "word": "pernah",
+          "start": 6.96,
+          "end": 7.28
+        },
+        {
+          "word": "lagi",
+          "start": 7.28,
+          "end": 7.72
+        },
+        {
+          "word": "berani",
+          "start": 7.72,
+          "end": 8.1
+        },
+        {
+          "word": "naik",
+          "start": 8.1,
+          "end": 8.34
+        },
+        {
+          "word": "gunung",
+          "start": 8.34,
+          "end": 8.72
+        },
+        {
+          "word": "saat",
+          "start": 8.72,
+          "end": 8.96
+        },
+        {
+          "word": "cuaca",
+          "start": 8.96,
+          "end": 9.26
+        },
+        {
+          "word": "mendung.",
+          "start": 9.26,
+          "end": 9.66
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 10.52,
+      "end": 17.8,
+      "text": "Waktu itu saya, Bagas dan Rina sepakat mendaki lewat jelur lama karena ingin suasana yang lebih sepi.",
+      "words": [
+        {
+          "word": "Waktu",
+          "start": 10.52,
+          "end": 11.24
+        },
+        {
+          "word": "itu",
+          "start": 11.24,
+          "end": 11.5
+        },
+        {
+          "word": "saya,",
+          "start": 11.5,
+          "end": 12.22
+        },
+        {
+          "word": "Bagas",
+          "start": 12.66,
+          "end": 13.12
+        },
+        {
+          "word": "dan",
+          "start": 13.12,
+          "end": 13.28
+        },
+        {
+          "word": "Rina",
+          "start": 13.28,
+          "end": 13.58
+        },
+        {
+          "word": "sepakat",
+          "start": 13.58,
+          "end": 14.06
+        },
+        {
+          "word": "mendaki",
+          "start": 14.06,
+          "end": 14.46
+        },
+        {
+          "word": "lewat",
+          "start": 14.46,
+          "end": 14.76
+        },
+        {
+          "word": "jelur",
+          "start": 14.76,
+          "end": 15.02
+        },
+        {
+          "word": "lama",
+          "start": 15.02,
+          "end": 15.32
+        },
+        {
+          "word": "karena",
+          "start": 15.32,
+          "end": 16.2
+        },
+        {
+          "word": "ingin",
+          "start": 16.2,
+          "end": 16.72
+        },
+        {
+          "word": "suasana",
+          "start": 16.72,
+          "end": 17.16
+        },
+        {
+          "word": "yang",
+          "start": 17.16,
+          "end": 17.28
+        },
+        {
+          "word": "lebih",
+          "start": 17.28,
+          "end": 17.48
+        },
+        {
+          "word": "sepi.",
+          "start": 17.48,
+          "end": 17.8
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 18.7,
+      "end": 28.04,
+      "text": "Awalnya semua berjalan lancar, sampai pukul 5 sore, kabut tebal mendadak turun saat kami baru melewati pos 4 di ketinggian 2.800 meter.",
+      "words": [
+        {
+          "word": "Awalnya",
+          "start": 18.7,
+          "end": 19.36
+        },
+        {
+          "word": "semua",
+          "start": 19.36,
+          "end": 19.74
+        },
+        {
+          "word": "berjalan",
+          "start": 19.74,
+          "end": 20.16
+        },
+        {
+          "word": "lancar,",
+          "start": 20.16,
+          "end": 20.64
+        },
+        {
+          "word": "sampai",
+          "start": 21.06,
+          "end": 21.58
+        },
+        {
+          "word": "pukul",
+          "start": 21.58,
+          "end": 21.9
+        },
+        {
+          "word": "5",
+          "start": 21.9,
+          "end": 22.12
+        },
+        {
+          "word": "sore,",
+          "start": 22.12,
+          "end": 22.44
+        },
+        {
+          "word": "kabut",
+          "start": 22.92,
+          "end": 23.34
+        },
+        {
+          "word": "tebal",
+          "start": 23.34,
+          "end": 23.72
+        },
+        {
+          "word": "mendadak",
+          "start": 23.72,
+          "end": 24.2
+        },
+        {
+          "word": "turun",
+          "start": 24.2,
+          "end": 24.52
+        },
+        {
+          "word": "saat",
+          "start": 24.52,
+          "end": 24.68
+        },
+        {
+          "word": "kami",
+          "start": 24.68,
+          "end": 24.98
+        },
+        {
+          "word": "baru",
+          "start": 24.98,
+          "end": 25.24
+        },
+        {
+          "word": "melewati",
+          "start": 25.24,
+          "end": 25.64
+        },
+        {
+          "word": "pos",
+          "start": 25.64,
+          "end": 25.86
+        },
+        {
+          "word": "4",
+          "start": 25.86,
+          "end": 26.2
+        },
+        {
+          "word": "di",
+          "start": 26.2,
+          "end": 26.44
+        },
+        {
+          "word": "ketinggian",
+          "start": 26.44,
+          "end": 26.78
+        },
+        {
+          "word": "2",
+          "start": 26.78,
+          "end": 26.96
+        },
+        {
+          "word": ".800",
+          "start": 26.96,
+          "end": 27.58
+        },
+        {
+          "word": "meter.",
+          "start": 27.58,
+          "end": 28.04
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "start": 28.94,
+      "end": 35.72,
+      "text": "Suhu langsung anjelok, carak pandang tinggal 3 meter, dan Rina sudah mulai menggigil ke lelahan.",
+      "words": [
+        {
+          "word": "Suhu",
+          "start": 28.94,
+          "end": 29.66
+        },
+        {
+          "word": "langsung",
+          "start": 29.66,
+          "end": 30.04
+        },
+        {
+          "word": "anjelok,",
+          "start": 30.04,
+          "end": 30.62
+        },
+        {
+          "word": "carak",
+          "start": 31.22,
+          "end": 31.48
+        },
+        {
+          "word": "pandang",
+          "start": 31.48,
+          "end": 31.96
+        },
+        {
+          "word": "tinggal",
+          "start": 31.96,
+          "end": 32.44
+        },
+        {
+          "word": "3",
+          "start": 32.44,
+          "end": 32.68
+        },
+        {
+          "word": "meter,",
+          "start": 32.68,
+          "end": 32.96
+        },
+        {
+          "word": "dan",
+          "start": 33.42,
+          "end": 33.88
+        },
+        {
+          "word": "Rina",
+          "start": 33.88,
+          "end": 34.24
+        },
+        {
+          "word": "sudah",
+          "start": 34.24,
+          "end": 34.5
+        },
+        {
+          "word": "mulai",
+          "start": 34.5,
+          "end": 34.76
+        },
+        {
+          "word": "menggigil",
+          "start": 34.76,
+          "end": 35.26
+        },
+        {
+          "word": "ke",
+          "start": 35.26,
+          "end": 35.4
+        },
+        {
+          "word": "lelahan.",
+          "start": 35.4,
+          "end": 35.72
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "start": 36.5,
+      "end": 43.66,
+      "text": "Saya menyerangkan untuk buka tenda darurat di pinggir jalur, tapi Bagas menolak karena katanya area kemsabana tinggal setengah jam lagi.",
+      "words": [
+        {
+          "word": "Saya",
+          "start": 36.5,
+          "end": 36.86
+        },
+        {
+          "word": "menyerangkan",
+          "start": 36.86,
+          "end": 37.42
+        },
+        {
+          "word": "untuk",
+          "start": 37.42,
+          "end": 37.62
+        },
+        {
+          "word": "buka",
+          "start": 37.62,
+          "end": 37.86
+        },
+        {
+          "word": "tenda",
+          "start": 37.86,
+          "end": 38.1
+        },
+        {
+          "word": "darurat",
+          "start": 38.1,
+          "end": 38.44
+        },
+        {
+          "word": "di",
+          "start": 38.44,
+          "end": 38.64
+        },
+        {
+          "word": "pinggir",
+          "start": 38.64,
+          "end": 38.84
+        },
+        {
+          "word": "jalur,",
+          "start": 38.84,
+          "end": 39.24
+        },
+        {
+          "word": "tapi",
+          "start": 39.64,
+          "end": 39.94
+        },
+        {
+          "word": "Bagas",
+          "start": 39.94,
+          "end": 40.28
+        },
+        {
+          "word": "menolak",
+          "start": 40.28,
+          "end": 40.74
+        },
+        {
+          "word": "karena",
+          "start": 40.74,
+          "end": 41.22
+        },
+        {
+          "word": "katanya",
+          "start": 41.22,
+          "end": 41.56
+        },
+        {
+          "word": "area",
+          "start": 41.56,
+          "end": 41.78
+        },
+        {
+          "word": "kemsabana",
+          "start": 41.78,
+          "end": 42.54
+        },
+        {
+          "word": "tinggal",
+          "start": 42.54,
+          "end": 42.88
+        },
+        {
+          "word": "setengah",
+          "start": 42.88,
+          "end": 43.22
+        },
+        {
+          "word": "jam",
+          "start": 43.22,
+          "end": 43.4
+        },
+        {
+          "word": "lagi.",
+          "start": 43.4,
+          "end": 43.66
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "start": 44.42,
+      "end": 50.82,
+      "text": "Karena tidak mau berdebat di tengah dingin, kami terpaksa lanjut berjalan menembus kabut dengan mengadalkan cahaya headlamp.",
+      "words": [
+        {
+          "word": "Karena",
+          "start": 44.42,
+          "end": 44.92
+        },
+        {
+          "word": "tidak",
+          "start": 44.92,
+          "end": 45.1
+        },
+        {
+          "word": "mau",
+          "start": 45.1,
+          "end": 45.3
+        },
+        {
+          "word": "berdebat",
+          "start": 45.3,
+          "end": 45.78
+        },
+        {
+          "word": "di",
+          "start": 45.78,
+          "end": 45.9
+        },
+        {
+          "word": "tengah",
+          "start": 45.9,
+          "end": 46.1
+        },
+        {
+          "word": "dingin,",
+          "start": 46.1,
+          "end": 46.46
+        },
+        {
+          "word": "kami",
+          "start": 46.78,
+          "end": 47.0
+        },
+        {
+          "word": "terpaksa",
+          "start": 47.0,
+          "end": 47.5
+        },
+        {
+          "word": "lanjut",
+          "start": 47.5,
+          "end": 47.86
+        },
+        {
+          "word": "berjalan",
+          "start": 47.86,
+          "end": 48.36
+        },
+        {
+          "word": "menembus",
+          "start": 48.36,
+          "end": 48.92
+        },
+        {
+          "word": "kabut",
+          "start": 48.92,
+          "end": 49.34
+        },
+        {
+          "word": "dengan",
+          "start": 49.34,
+          "end": 49.56
+        },
+        {
+          "word": "mengadalkan",
+          "start": 49.56,
+          "end": 50.1
+        },
+        {
+          "word": "cahaya",
+          "start": 50.1,
+          "end": 50.42
+        },
+        {
+          "word": "headlamp.",
+          "start": 50.42,
+          "end": 50.82
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "start": 50.82,
+      "end": 59.76,
+      "text": "Entah sejak kapan, pita penanda jalur di pohon-pohon mulai jarang terlihat, dan tanjakan yang kami lewati terasa jauh lebih datar dari biasanya.",
+      "words": [
+        {
+          "word": "Entah",
+          "start": 50.82,
+          "end": 51.84
+        },
+        {
+          "word": "sejak",
+          "start": 51.84,
+          "end": 52.16
+        },
+        {
+          "word": "kapan,",
+          "start": 52.16,
+          "end": 52.46
+        },
+        {
+          "word": "pita",
+          "start": 52.9,
+          "end": 53.16
+        },
+        {
+          "word": "penanda",
+          "start": 53.16,
+          "end": 53.46
+        },
+        {
+          "word": "jalur",
+          "start": 53.46,
+          "end": 53.86
+        },
+        {
+          "word": "di",
+          "start": 53.86,
+          "end": 53.96
+        },
+        {
+          "word": "pohon",
+          "start": 53.96,
+          "end": 54.22
+        },
+        {
+          "word": "-pohon",
+          "start": 54.22,
+          "end": 54.52
+        },
+        {
+          "word": "mulai",
+          "start": 54.52,
+          "end": 54.76
+        },
+        {
+          "word": "jarang",
+          "start": 54.76,
+          "end": 55.08
+        },
+        {
+          "word": "terlihat,",
+          "start": 55.08,
+          "end": 56.04
+        },
+        {
+          "word": "dan",
+          "start": 56.04,
+          "end": 56.34
+        },
+        {
+          "word": "tanjakan",
+          "start": 56.34,
+          "end": 56.8
+        },
+        {
+          "word": "yang",
+          "start": 56.8,
+          "end": 56.96
+        },
+        {
+          "word": "kami",
+          "start": 56.96,
+          "end": 57.16
+        },
+        {
+          "word": "lewati",
+          "start": 57.16,
+          "end": 57.58
+        },
+        {
+          "word": "terasa",
+          "start": 57.58,
+          "end": 58.22
+        },
+        {
+          "word": "jauh",
+          "start": 58.22,
+          "end": 58.58
+        },
+        {
+          "word": "lebih",
+          "start": 58.58,
+          "end": 58.76
+        },
+        {
+          "word": "datar",
+          "start": 58.76,
+          "end": 59.18
+        },
+        {
+          "word": "dari",
+          "start": 59.18,
+          "end": 59.34
+        },
+        {
+          "word": "biasanya.",
+          "start": 59.34,
+          "end": 59.76
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "start": 60.52,
+      "end": 67.5,
+      "text": "Tepat saat jam tangan saya menunjukkan pukul setengah 7 malam, angin gunung yang tadinya kencang mendadak berhenti total.",
+      "words": [
+        {
+          "word": "Tepat",
+          "start": 60.52,
+          "end": 60.86
+        },
+        {
+          "word": "saat",
+          "start": 60.86,
+          "end": 61.08
+        },
+        {
+          "word": "jam",
+          "start": 61.08,
+          "end": 61.38
+        },
+        {
+          "word": "tangan",
+          "start": 61.38,
+          "end": 61.72
+        },
+        {
+          "word": "saya",
+          "start": 61.72,
+          "end": 61.94
+        },
+        {
+          "word": "menunjukkan",
+          "start": 61.94,
+          "end": 62.46
+        },
+        {
+          "word": "pukul",
+          "start": 62.46,
+          "end": 62.82
+        },
+        {
+          "word": "setengah",
+          "start": 62.82,
+          "end": 63.2
+        },
+        {
+          "word": "7",
+          "start": 63.2,
+          "end": 63.36
+        },
+        {
+          "word": "malam,",
+          "start": 63.36,
+          "end": 63.82
+        },
+        {
+          "word": "angin",
+          "start": 64.44,
+          "end": 64.66
+        },
+        {
+          "word": "gunung",
+          "start": 64.66,
+          "end": 65.06
+        },
+        {
+          "word": "yang",
+          "start": 65.06,
+          "end": 65.28
+        },
+        {
+          "word": "tadinya",
+          "start": 65.28,
+          "end": 65.68
+        },
+        {
+          "word": "kencang",
+          "start": 65.68,
+          "end": 66.22
+        },
+        {
+          "word": "mendadak",
+          "start": 66.22,
+          "end": 66.94
+        },
+        {
+          "word": "berhenti",
+          "start": 66.94,
+          "end": 67.2
+        },
+        {
+          "word": "total.",
+          "start": 67.2,
+          "end": 67.5
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "start": 68.32,
+      "end": 75.34,
+      "text": "Hutan di sekitar kami menjadi sangat sunyi, sampai-sampai suara langkah kaki kami di atas daun kering terdengar begitu jelas.",
+      "words": [
+        {
+          "word": "Hutan",
+          "start": 68.32,
+          "end": 68.62
+        },
+        {
+          "word": "di",
+          "start": 68.62,
+          "end": 68.84
+        },
+        {
+          "word": "sekitar",
+          "start": 68.84,
+          "end": 69.08
+        },
+        {
+          "word": "kami",
+          "start": 69.08,
+          "end": 69.42
+        },
+        {
+          "word": "menjadi",
+          "start": 69.42,
+          "end": 69.7
+        },
+        {
+          "word": "sangat",
+          "start": 69.7,
+          "end": 70.14
+        },
+        {
+          "word": "sunyi,",
+          "start": 70.14,
+          "end": 71.08
+        },
+        {
+          "word": "sampai",
+          "start": 71.08,
+          "end": 71.34
+        },
+        {
+          "word": "-sampai",
+          "start": 71.34,
+          "end": 71.78
+        },
+        {
+          "word": "suara",
+          "start": 71.78,
+          "end": 72.46
+        },
+        {
+          "word": "langkah",
+          "start": 72.46,
+          "end": 72.84
+        },
+        {
+          "word": "kaki",
+          "start": 72.84,
+          "end": 73.08
+        },
+        {
+          "word": "kami",
+          "start": 73.08,
+          "end": 73.34
+        },
+        {
+          "word": "di",
+          "start": 73.34,
+          "end": 73.52
+        },
+        {
+          "word": "atas",
+          "start": 73.52,
+          "end": 73.76
+        },
+        {
+          "word": "daun",
+          "start": 73.76,
+          "end": 74.04
+        },
+        {
+          "word": "kering",
+          "start": 74.04,
+          "end": 74.28
+        },
+        {
+          "word": "terdengar",
+          "start": 74.28,
+          "end": 74.82
+        },
+        {
+          "word": "begitu",
+          "start": 74.82,
+          "end": 75.0
+        },
+        {
+          "word": "jelas.",
+          "start": 75.0,
+          "end": 75.34
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "start": 75.34,
+      "end": 82.54,
+      "text": "Lalu, dari arah depan dibalik kabut, terdengar suara samar yang membuat langkah saya langsung terhenti.",
+      "words": [
+        {
+          "word": "Lalu,",
+          "start": 75.34,
+          "end": 76.54
+        },
+        {
+          "word": "dari",
+          "start": 76.86,
+          "end": 77.18
+        },
+        {
+          "word": "arah",
+          "start": 77.18,
+          "end": 77.44
+        },
+        {
+          "word": "depan",
+          "start": 77.44,
+          "end": 77.8
+        },
+        {
+          "word": "dibalik",
+          "start": 77.8,
+          "end": 78.42
+        },
+        {
+          "word": "kabut,",
+          "start": 78.42,
+          "end": 78.74
+        },
+        {
+          "word": "terdengar",
+          "start": 79.24,
+          "end": 79.76
+        },
+        {
+          "word": "suara",
+          "start": 79.76,
+          "end": 80.1
+        },
+        {
+          "word": "samar",
+          "start": 80.1,
+          "end": 80.62
+        },
+        {
+          "word": "yang",
+          "start": 80.62,
+          "end": 80.78
+        },
+        {
+          "word": "membuat",
+          "start": 80.78,
+          "end": 81.2
+        },
+        {
+          "word": "langkah",
+          "start": 81.2,
+          "end": 81.54
+        },
+        {
+          "word": "saya",
+          "start": 81.54,
+          "end": 81.78
+        },
+        {
+          "word": "langsung",
+          "start": 81.78,
+          "end": 82.18
+        },
+        {
+          "word": "terhenti.",
+          "start": 82.18,
+          "end": 82.54
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "start": 83.1,
+      "end": 88.9,
+      "text": "Bukan suara binatang buas, melayangkan suara keramayan orang banyak yang sedang mengobrol dan tawar menawar.",
+      "words": [
+        {
+          "word": "Bukan",
+          "start": 83.1,
+          "end": 83.4
+        },
+        {
+          "word": "suara",
+          "start": 83.4,
+          "end": 83.66
+        },
+        {
+          "word": "binatang",
+          "start": 83.66,
+          "end": 84.02
+        },
+        {
+          "word": "buas,",
+          "start": 84.02,
+          "end": 84.4
+        },
+        {
+          "word": "melayangkan",
+          "start": 85.02,
+          "end": 85.44
+        },
+        {
+          "word": "suara",
+          "start": 85.44,
+          "end": 85.8
+        },
+        {
+          "word": "keramayan",
+          "start": 85.8,
+          "end": 86.3
+        },
+        {
+          "word": "orang",
+          "start": 86.3,
+          "end": 86.58
+        },
+        {
+          "word": "banyak",
+          "start": 86.58,
+          "end": 87.0
+        },
+        {
+          "word": "yang",
+          "start": 87.0,
+          "end": 87.2
+        },
+        {
+          "word": "sedang",
+          "start": 87.2,
+          "end": 87.5
+        },
+        {
+          "word": "mengobrol",
+          "start": 87.5,
+          "end": 87.94
+        },
+        {
+          "word": "dan",
+          "start": 87.94,
+          "end": 88.16
+        },
+        {
+          "word": "tawar",
+          "start": 88.16,
+          "end": 88.46
+        },
+        {
+          "word": "menawar.",
+          "start": 88.46,
+          "end": 88.9
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "start": 89.54,
+      "end": 97.16,
+      "text": "Makin kami dengarkan, terdengar jelas suara dentingan piring seng, langkah kaki ratusan orang, dan tawa yang bergema pelan.",
+      "words": [
+        {
+          "word": "Makin",
+          "start": 89.54,
+          "end": 90.04
+        },
+        {
+          "word": "kami",
+          "start": 90.04,
+          "end": 90.26
+        },
+        {
+          "word": "dengarkan,",
+          "start": 90.26,
+          "end": 90.76
+        },
+        {
+          "word": "terdengar",
+          "start": 91.34,
+          "end": 91.72
+        },
+        {
+          "word": "jelas",
+          "start": 91.72,
+          "end": 92.0
+        },
+        {
+          "word": "suara",
+          "start": 92.0,
+          "end": 92.32
+        },
+        {
+          "word": "dentingan",
+          "start": 92.32,
+          "end": 92.9
+        },
+        {
+          "word": "piring",
+          "start": 92.9,
+          "end": 93.14
+        },
+        {
+          "word": "seng,",
+          "start": 93.14,
+          "end": 93.48
+        },
+        {
+          "word": "langkah",
+          "start": 93.96,
+          "end": 94.32
+        },
+        {
+          "word": "kaki",
+          "start": 94.32,
+          "end": 94.58
+        },
+        {
+          "word": "ratusan",
+          "start": 94.58,
+          "end": 95.04
+        },
+        {
+          "word": "orang,",
+          "start": 95.04,
+          "end": 95.38
+        },
+        {
+          "word": "dan",
+          "start": 95.96,
+          "end": 96.02
+        },
+        {
+          "word": "tawa",
+          "start": 96.02,
+          "end": 96.36
+        },
+        {
+          "word": "yang",
+          "start": 96.36,
+          "end": 96.5
+        },
+        {
+          "word": "bergema",
+          "start": 96.5,
+          "end": 96.8
+        },
+        {
+          "word": "pelan.",
+          "start": 96.8,
+          "end": 97.16
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "start": 97.16,
+      "end": 100.5,
+      "text": "Rina langsung mencengkeram jaket saya sambil berbisik.",
+      "words": [
+        {
+          "word": "Rina",
+          "start": 97.16,
+          "end": 98.2
+        },
+        {
+          "word": "langsung",
+          "start": 98.2,
+          "end": 98.58
+        },
+        {
+          "word": "mencengkeram",
+          "start": 98.58,
+          "end": 99.2
+        },
+        {
+          "word": "jaket",
+          "start": 99.2,
+          "end": 99.46
+        },
+        {
+          "word": "saya",
+          "start": 99.46,
+          "end": 99.7
+        },
+        {
+          "word": "sambil",
+          "start": 99.7,
+          "end": 100.04
+        },
+        {
+          "word": "berbisik.",
+          "start": 100.04,
+          "end": 100.5
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "start": 100.96,
+      "end": 106.94,
+      "text": "Dit, di atas ini kan, nggak ada warung. Saya berusaha tetap tenang dan meminta mereka putar balik.",
+      "words": [
+        {
+          "word": "Dit,",
+          "start": 100.96,
+          "end": 101.2
+        },
+        {
+          "word": "di",
+          "start": 101.82,
+          "end": 101.96
+        },
+        {
+          "word": "atas",
+          "start": 101.96,
+          "end": 102.16
+        },
+        {
+          "word": "ini",
+          "start": 102.16,
+          "end": 102.32
+        },
+        {
+          "word": "kan,",
+          "start": 102.32,
+          "end": 102.5
+        },
+        {
+          "word": "nggak",
+          "start": 102.76,
+          "end": 102.94
+        },
+        {
+          "word": "ada",
+          "start": 102.94,
+          "end": 103.06
+        },
+        {
+          "word": "warung.",
+          "start": 103.06,
+          "end": 103.36
+        },
+        {
+          "word": "Saya",
+          "start": 103.84,
+          "end": 104.2
+        },
+        {
+          "word": "berusaha",
+          "start": 104.2,
+          "end": 104.6
+        },
+        {
+          "word": "tetap",
+          "start": 104.6,
+          "end": 104.88
+        },
+        {
+          "word": "tenang",
+          "start": 104.88,
+          "end": 105.18
+        },
+        {
+          "word": "dan",
+          "start": 105.18,
+          "end": 105.6
+        },
+        {
+          "word": "meminta",
+          "start": 105.6,
+          "end": 106.08
+        },
+        {
+          "word": "mereka",
+          "start": 106.08,
+          "end": 106.28
+        },
+        {
+          "word": "putar",
+          "start": 106.28,
+          "end": 106.62
+        },
+        {
+          "word": "balik.",
+          "start": 106.62,
+          "end": 106.94
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "start": 107.32,
+      "end": 111.0,
+      "text": "Karena saya langsung teringat pantangan lama soal pasar setan di gunung ini.",
+      "words": [
+        {
+          "word": "Karena",
+          "start": 107.32,
+          "end": 107.7
+        },
+        {
+          "word": "saya",
+          "start": 107.7,
+          "end": 107.86
+        },
+        {
+          "word": "langsung",
+          "start": 107.86,
+          "end": 108.14
+        },
+        {
+          "word": "teringat",
+          "start": 108.14,
+          "end": 108.5
+        },
+        {
+          "word": "pantangan",
+          "start": 108.5,
+          "end": 108.9
+        },
+        {
+          "word": "lama",
+          "start": 108.9,
+          "end": 109.24
+        },
+        {
+          "word": "soal",
+          "start": 109.24,
+          "end": 109.6
+        },
+        {
+          "word": "pasar",
+          "start": 109.6,
+          "end": 109.88
+        },
+        {
+          "word": "setan",
+          "start": 109.88,
+          "end": 110.44
+        },
+        {
+          "word": "di",
+          "start": 110.44,
+          "end": 110.58
+        },
+        {
+          "word": "gunung",
+          "start": 110.58,
+          "end": 110.78
+        },
+        {
+          "word": "ini.",
+          "start": 110.78,
+          "end": 111.0
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "start": 111.64,
+      "end": 114.76,
+      "text": "Tapi bagas justru tertawa pelan dan menunjuk ke arah depan.",
+      "words": [
+        {
+          "word": "Tapi",
+          "start": 111.64,
+          "end": 112.04
+        },
+        {
+          "word": "bagas",
+          "start": 112.04,
+          "end": 112.36
+        },
+        {
+          "word": "justru",
+          "start": 112.36,
+          "end": 112.66
+        },
+        {
+          "word": "tertawa",
+          "start": 112.66,
+          "end": 113.0
+        },
+        {
+          "word": "pelan",
+          "start": 113.0,
+          "end": 113.42
+        },
+        {
+          "word": "dan",
+          "start": 113.42,
+          "end": 113.86
+        },
+        {
+          "word": "menunjuk",
+          "start": 113.86,
+          "end": 114.18
+        },
+        {
+          "word": "ke",
+          "start": 114.18,
+          "end": 114.34
+        },
+        {
+          "word": "arah",
+          "start": 114.34,
+          "end": 114.54
+        },
+        {
+          "word": "depan.",
+          "start": 114.54,
+          "end": 114.76
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "start": 115.5,
+      "end": 123.4,
+      "text": "Di kejauhan, dibalik tebalnya kabut putih, tiba-tiba menyalah di retan cahaya kuning hangat seperti lampu minyak dari tenda-tenda warung.",
+      "words": [
+        {
+          "word": "Di",
+          "start": 115.5,
+          "end": 115.64
+        },
+        {
+          "word": "kejauhan,",
+          "start": 115.64,
+          "end": 116.1
+        },
+        {
+          "word": "dibalik",
+          "start": 116.5,
+          "end": 116.96
+        },
+        {
+          "word": "tebalnya",
+          "start": 116.96,
+          "end": 117.44
+        },
+        {
+          "word": "kabut",
+          "start": 117.44,
+          "end": 117.7
+        },
+        {
+          "word": "putih,",
+          "start": 117.7,
+          "end": 118.1
+        },
+        {
+          "word": "tiba",
+          "start": 118.64,
+          "end": 118.86
+        },
+        {
+          "word": "-tiba",
+          "start": 118.86,
+          "end": 119.12
+        },
+        {
+          "word": "menyalah",
+          "start": 119.12,
+          "end": 119.6
+        },
+        {
+          "word": "di",
+          "start": 119.6,
+          "end": 119.72
+        },
+        {
+          "word": "retan",
+          "start": 119.72,
+          "end": 119.96
+        },
+        {
+          "word": "cahaya",
+          "start": 119.96,
+          "end": 120.3
+        },
+        {
+          "word": "kuning",
+          "start": 120.3,
+          "end": 120.62
+        },
+        {
+          "word": "hangat",
+          "start": 120.62,
+          "end": 121.02
+        },
+        {
+          "word": "seperti",
+          "start": 121.02,
+          "end": 121.52
+        },
+        {
+          "word": "lampu",
+          "start": 121.52,
+          "end": 122.0
+        },
+        {
+          "word": "minyak",
+          "start": 122.0,
+          "end": 122.3
+        },
+        {
+          "word": "dari",
+          "start": 122.3,
+          "end": 122.5
+        },
+        {
+          "word": "tenda",
+          "start": 122.5,
+          "end": 122.8
+        },
+        {
+          "word": "-tenda",
+          "start": 122.8,
+          "end": 122.96
+        },
+        {
+          "word": "warung.",
+          "start": 122.96,
+          "end": 123.4
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "start": 123.4,
+      "end": 129.6,
+      "text": "Tanpa menunggu saya, bagas langsung melangkah maju mendekati cahaya itu sambil berkata,",
+      "words": [
+        {
+          "word": "Tanpa",
+          "start": 123.4,
+          "end": 124.2
+        },
+        {
+          "word": "menunggu",
+          "start": 124.2,
+          "end": 124.58
+        },
+        {
+          "word": "saya,",
+          "start": 124.58,
+          "end": 124.9
+        },
+        {
+          "word": "bagas",
+          "start": 125.4,
+          "end": 125.8
+        },
+        {
+          "word": "langsung",
+          "start": 125.8,
+          "end": 126.46
+        },
+        {
+          "word": "melangkah",
+          "start": 126.46,
+          "end": 127.02
+        },
+        {
+          "word": "maju",
+          "start": 127.02,
+          "end": 127.44
+        },
+        {
+          "word": "mendekati",
+          "start": 127.44,
+          "end": 128.12
+        },
+        {
+          "word": "cahaya",
+          "start": 128.12,
+          "end": 128.58
+        },
+        {
+          "word": "itu",
+          "start": 128.58,
+          "end": 128.86
+        },
+        {
+          "word": "sambil",
+          "start": 128.86,
+          "end": 129.14
+        },
+        {
+          "word": "berkata,",
+          "start": 129.14,
+          "end": 129.6
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "start": 130.08,
+      "end": 131.72,
+      "text": "Tuh kan, beneran ada warung pendaki?",
+      "words": [
+        {
+          "word": "Tuh",
+          "start": 130.08,
+          "end": 130.22
+        },
+        {
+          "word": "kan,",
+          "start": 130.22,
+          "end": 130.44
+        },
+        {
+          "word": "beneran",
+          "start": 130.66,
+          "end": 131.04
+        },
+        {
+          "word": "ada",
+          "start": 131.04,
+          "end": 131.18
+        },
+        {
+          "word": "warung",
+          "start": 131.18,
+          "end": 131.42
+        },
+        {
+          "word": "pendaki?",
+          "start": 131.42,
+          "end": 131.72
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "start": 133.4,
+      "end": 141.02,
+      "text": "Kami belum sadar, langkah nekat bagas malam itu justru membawa kami masuk ke tempat yang bukan milik manusia.",
+      "words": [
+        {
+          "word": "Kami",
+          "start": 133.08,
+          "end": 133.48
+        },
+        {
+          "word": "belum",
+          "start": 133.48,
+          "end": 133.8
+        },
+        {
+          "word": "sadar,",
+          "start": 133.8,
+          "end": 134.44
+        },
+        {
+          "word": "langkah",
+          "start": 134.88,
+          "end": 135.3
+        },
+        {
+          "word": "nekat",
+          "start": 135.3,
+          "end": 135.58
+        },
+        {
+          "word": "bagas",
+          "start": 135.58,
+          "end": 136.06
+        },
+        {
+          "word": "malam",
+          "start": 136.06,
+          "end": 136.36
+        },
+        {
+          "word": "itu",
+          "start": 136.36,
+          "end": 136.68
+        },
+        {
+          "word": "justru",
+          "start": 136.68,
+          "end": 137.46
+        },
+        {
+          "word": "membawa",
+          "start": 137.46,
+          "end": 137.86
+        },
+        {
+          "word": "kami",
+          "start": 137.86,
+          "end": 138.22
+        },
+        {
+          "word": "masuk",
+          "start": 138.22,
+          "end": 138.72
+        },
+        {
+          "word": "ke",
+          "start": 138.72,
+          "end": 138.94
+        },
+        {
+          "word": "tempat",
+          "start": 138.94,
+          "end": 139.32
+        },
+        {
+          "word": "yang",
+          "start": 139.32,
+          "end": 139.5
+        },
+        {
+          "word": "bukan",
+          "start": 139.5,
+          "end": 140.0
+        },
+        {
+          "word": "milik",
+          "start": 140.0,
+          "end": 140.44
+        },
+        {
+          "word": "manusia.",
+          "start": 140.44,
+          "end": 141.02
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "start": 141.78,
+      "end": 144.72,
+      "text": "Apa yang sebenarnya ada dibalik cahaya kuning itu?",
+      "words": [
+        {
+          "word": "Apa",
+          "start": 141.78,
+          "end": 142.36
+        },
+        {
+          "word": "yang",
+          "start": 142.36,
+          "end": 142.6
+        },
+        {
+          "word": "sebenarnya",
+          "start": 142.6,
+          "end": 143.1
+        },
+        {
+          "word": "ada",
+          "start": 143.1,
+          "end": 143.42
+        },
+        {
+          "word": "dibalik",
+          "start": 143.42,
+          "end": 143.88
+        },
+        {
+          "word": "cahaya",
+          "start": 143.88,
+          "end": 144.2
+        },
+        {
+          "word": "kuning",
+          "start": 144.2,
+          "end": 144.48
+        },
+        {
+          "word": "itu?",
+          "start": 144.48,
+          "end": 144.72
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "start": 145.4,
+      "end": 147.1,
+      "text": "Tunggu kelanjutannya di part 2.",
+      "words": [
+        {
+          "word": "Tunggu",
+          "start": 145.4,
+          "end": 145.84
+        },
+        {
+          "word": "kelanjutannya",
+          "start": 145.84,
+          "end": 146.38
+        },
+        {
+          "word": "di",
+          "start": 146.38,
+          "end": 146.76
+        },
+        {
+          "word": "part",
+          "start": 146.76,
+          "end": 146.92
+        },
+        {
+          "word": "2.",
+          "start": 146.92,
+          "end": 147.1
+        }
+      ]
+    }
+  ]
+}
