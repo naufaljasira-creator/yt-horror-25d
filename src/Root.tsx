@@ -22,6 +22,8 @@ import { Episode14 } from './scenes/Episode14';
 import { EP14_DURATION_SEC } from './scenes/sceneDataEp14';
 import { Episode15 } from './scenes/Episode15';
 import { EP15_DURATION_SEC } from './scenes/sceneDataEp15';
+import { Episode16 } from './scenes/Episode16';
+import { EP16_DURATION_SEC } from './scenes/sceneDataEp16';
 
 export const RemotionRoot: React.FC = () => {
   const durEp5 = Math.round(EP5_DURATION_SEC * 30);
@@ -35,12 +37,21 @@ export const RemotionRoot: React.FC = () => {
   const durEp13 = Math.round(EP13_DURATION_SEC * 30);
   const durEp14 = Math.round(EP14_DURATION_SEC * 30);
   const durEp15 = Math.round(EP15_DURATION_SEC * 30);
+  const durEp16 = Math.round(EP16_DURATION_SEC * 30);
   return (
     <>
       <Composition
         id="HorrorVideo"
-        component={Episode15}
-        durationInFrames={durEp15}
+        component={Episode16}
+        durationInFrames={durEp16}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Episode16"
+        component={Episode16}
+        durationInFrames={durEp16}
         fps={30}
         width={1080}
         height={1920}
