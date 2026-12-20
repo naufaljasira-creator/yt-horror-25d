@@ -197,7 +197,6 @@ export const Episode17: React.FC = () => {
           fogOpacity: 0.62,
           darkness: 0.24,
           chars: [
-            { id: 'deer_red', pose: 'ep13_puppets/ent_deer_redeyes.png', x: 110, y: 145, scale: 0.95, zIndex: 11, animate: 'none' },
             { id: 'pocong_burnt', pose: 'ep13_puppets/ent_pocong_burnt.png', x: 540, y: 165, scale: 1.15, opacity: 0.9, zIndex: 12, animate: 'float' },
           ],
         };
